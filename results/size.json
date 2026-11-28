@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "bundlers": {
     "esbuild": "0.28.2",
     "rollup": "4.68.8",
@@ -8,64 +8,64 @@
   "rows": [
     {
       "pkg": "@duoquote/polytini",
-      "version": "0.1.8",
+      "version": "0.1.10",
       "note": "",
       "platform": "browser",
       "imports": {
         "decode": {
           "esbuild": {
-            "min": 1904,
-            "gzip": 1063
+            "min": 1999,
+            "gzip": 1113
           },
           "rollup": {
-            "min": 1864,
-            "gzip": 1021
+            "min": 1959,
+            "gzip": 1069
           },
           "webpack": {
-            "min": 1888,
-            "gzip": 1035
+            "min": 1983,
+            "gzip": 1087
           }
         },
         "encode": {
           "esbuild": {
-            "min": 3050,
-            "gzip": 1432
+            "min": 3193,
+            "gzip": 1485
           },
           "rollup": {
-            "min": 2926,
-            "gzip": 1433
+            "min": 3077,
+            "gzip": 1483
           },
           "webpack": {
-            "min": 3047,
-            "gzip": 1476
+            "min": 3197,
+            "gzip": 1538
           }
         },
         "both": {
           "esbuild": {
-            "min": 4209,
-            "gzip": 1895
+            "min": 4424,
+            "gzip": 2000
           },
           "rollup": {
-            "min": 4045,
-            "gzip": 1907
+            "min": 4268,
+            "gzip": 1983
           },
           "webpack": {
-            "min": 4194,
-            "gzip": 1939
+            "min": 4416,
+            "gzip": 2067
           }
         },
         "whole": {
           "esbuild": {
-            "min": 5368,
-            "gzip": 2278
+            "min": 5595,
+            "gzip": 2381
           },
           "rollup": {
-            "min": 5265,
-            "gzip": 2287
+            "min": 5487,
+            "gzip": 2406
           },
           "webpack": {
-            "min": 5538,
-            "gzip": 2397
+            "min": 5760,
+            "gzip": 2517
           }
         }
       }
@@ -606,7 +606,7 @@
     },
     {
       "pkg": "@duoquote/polytini/lite",
-      "version": "0.1.8",
+      "version": "0.1.10",
       "note": "",
       "platform": "browser",
       "imports": {
@@ -670,192 +670,192 @@
     },
     {
       "pkg": "@duoquote/polytini",
-      "version": "0.1.8",
+      "version": "0.1.10",
       "note": "/web entry",
       "platform": "browser",
       "imports": {
         "decode": {
           "esbuild": {
-            "min": 1904,
-            "gzip": 1063
+            "min": 1999,
+            "gzip": 1113
           },
           "rollup": {
-            "min": 1864,
-            "gzip": 1021
+            "min": 1959,
+            "gzip": 1069
           },
           "webpack": {
-            "min": 1888,
-            "gzip": 1035
+            "min": 1983,
+            "gzip": 1087
           }
         },
         "encode": {
           "esbuild": {
-            "min": 2202,
-            "gzip": 1222
+            "min": 2245,
+            "gzip": 1228
           },
           "rollup": {
-            "min": 2138,
-            "gzip": 1163
+            "min": 2181,
+            "gzip": 1167
           },
           "webpack": {
-            "min": 2199,
-            "gzip": 1204
+            "min": 2242,
+            "gzip": 1209
           }
         },
         "both": {
           "esbuild": {
-            "min": 3361,
-            "gzip": 1686
+            "min": 3476,
+            "gzip": 1743
           },
           "rollup": {
-            "min": 3257,
-            "gzip": 1604
+            "min": 3372,
+            "gzip": 1685
           },
           "webpack": {
-            "min": 3347,
-            "gzip": 1650
+            "min": 3462,
+            "gzip": 1737
           }
         },
         "whole": {
           "esbuild": {
-            "min": 4490,
-            "gzip": 2061
+            "min": 4609,
+            "gzip": 2116
           },
           "rollup": {
-            "min": 4401,
-            "gzip": 2006
+            "min": 4516,
+            "gzip": 2082
           },
           "webpack": {
-            "min": 4677,
-            "gzip": 2124
+            "min": 4792,
+            "gzip": 2199
           }
         }
       }
     },
     {
       "pkg": "@duoquote/polytini",
-      "version": "0.1.8",
+      "version": "0.1.10",
       "note": "node entry",
       "platform": "node",
       "imports": {
         "decode": {
           "esbuild": {
-            "min": 5557,
-            "gzip": 2561
+            "min": 5959,
+            "gzip": 2740
           },
           "rollup": {
-            "min": 5194,
-            "gzip": 2376
+            "min": 5746,
+            "gzip": 2624
           },
           "webpack": {
-            "min": 5235,
-            "gzip": 2384
+            "min": 5769,
+            "gzip": 2631
           }
         },
         "encode": {
           "esbuild": {
-            "min": 5557,
-            "gzip": 2562
+            "min": 5960,
+            "gzip": 2741
           },
           "rollup": {
-            "min": 5194,
-            "gzip": 2379
+            "min": 5755,
+            "gzip": 2629
           },
           "webpack": {
-            "min": 5235,
-            "gzip": 2384
+            "min": 5769,
+            "gzip": 2631
           }
         },
         "both": {
           "esbuild": {
-            "min": 5559,
-            "gzip": 2563
+            "min": 5962,
+            "gzip": 2742
           },
           "rollup": {
-            "min": 5205,
-            "gzip": 2381
+            "min": 5757,
+            "gzip": 2630
           },
           "webpack": {
-            "min": 5237,
-            "gzip": 2386
+            "min": 5771,
+            "gzip": 2632
           }
         },
         "whole": {
           "esbuild": {
-            "min": 5805,
-            "gzip": 2682
+            "min": 6208,
+            "gzip": 2861
           },
           "rollup": {
-            "min": 5700,
-            "gzip": 2595
+            "min": 6101,
+            "gzip": 2784
           },
           "webpack": {
-            "min": 5980,
-            "gzip": 2730
+            "min": 6381,
+            "gzip": 2913
           }
         }
       }
     },
     {
       "pkg": "@duoquote/polytini",
-      "version": "0.1.8",
+      "version": "0.1.10",
       "note": "/wasm, JS glue plus inlined .wasm",
       "platform": "browser",
       "imports": {
         "decode": {
           "esbuild": {
-            "min": 6789,
-            "gzip": 2925
+            "min": 6920,
+            "gzip": 2999
           },
           "rollup": {
-            "min": 6631,
-            "gzip": 2794
+            "min": 6729,
+            "gzip": 2849
           },
           "webpack": {
-            "min": 6684,
-            "gzip": 2832
+            "min": 6812,
+            "gzip": 2898
           }
         },
         "encode": {
           "esbuild": {
-            "min": 8069,
-            "gzip": 3413
+            "min": 8134,
+            "gzip": 3432
           },
           "rollup": {
-            "min": 7977,
-            "gzip": 3390
+            "min": 8047,
+            "gzip": 3412
           },
           "webpack": {
-            "min": 8011,
-            "gzip": 3413
+            "min": 8081,
+            "gzip": 3433
           }
         },
         "both": {
           "esbuild": {
-            "min": 9260,
-            "gzip": 3880
+            "min": 9403,
+            "gzip": 3960
           },
           "rollup": {
-            "min": 9110,
-            "gzip": 3875
+            "min": 9252,
+            "gzip": 3937
           },
           "webpack": {
-            "min": 9180,
-            "gzip": 3884
+            "min": 9322,
+            "gzip": 3991
           }
         },
         "whole": {
           "esbuild": {
-            "min": 14370,
-            "gzip": 5671
+            "min": 14650,
+            "gzip": 5793
           },
           "rollup": {
-            "min": 14236,
-            "gzip": 5458
+            "min": 14520,
+            "gzip": 5599
           },
           "webpack": {
-            "min": 14607,
-            "gzip": 5580
+            "min": 14891,
+            "gzip": 5717
           }
         }
       }
@@ -948,64 +948,64 @@
     },
     {
       "pkg": "@duoquote/polytini",
-      "version": "0.1.8",
+      "version": "0.1.10",
       "note": "/flexible",
       "platform": "browser",
       "imports": {
         "decode": {
           "esbuild": {
-            "min": 2241,
-            "gzip": 1121
+            "min": 2301,
+            "gzip": 1149
           },
           "rollup": {
-            "min": 2145,
-            "gzip": 1054
+            "min": 2260,
+            "gzip": 1129
           },
           "webpack": {
-            "min": 2216,
-            "gzip": 1085
+            "min": 2259,
+            "gzip": 1126
           }
         },
         "encode": {
           "esbuild": {
-            "min": 2109,
-            "gzip": 1250
+            "min": 2107,
+            "gzip": 1262
           },
           "rollup": {
-            "min": 2121,
-            "gzip": 1234
+            "min": 2117,
+            "gzip": 1245
           },
           "webpack": {
-            "min": 2114,
-            "gzip": 1231
+            "min": 2110,
+            "gzip": 1242
           }
         },
         "both": {
           "esbuild": {
-            "min": 3899,
-            "gzip": 1900
+            "min": 4023,
+            "gzip": 1968
           },
           "rollup": {
-            "min": 3906,
-            "gzip": 1893
+            "min": 4017,
+            "gzip": 1975
           },
           "webpack": {
-            "min": 3905,
-            "gzip": 1890
+            "min": 4016,
+            "gzip": 1972
           }
         },
         "whole": {
           "esbuild": {
-            "min": 4300,
-            "gzip": 2107
+            "min": 4424,
+            "gzip": 2178
           },
           "rollup": {
-            "min": 4161,
-            "gzip": 2028
+            "min": 4272,
+            "gzip": 2120
           },
           "webpack": {
-            "min": 4492,
-            "gzip": 2190
+            "min": 4603,
+            "gzip": 2270
           }
         }
       }

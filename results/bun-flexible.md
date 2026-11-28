@@ -3,29 +3,29 @@
 - Runtime: Bun v1.4.3 (JavaScriptCore)
 - CPU: AMD Ryzen 7 5800X 8-Core Processor, 16 threads, 64 GiB RAM
 - OS: Windows_NT 10.0.26300 x64
-- Date: 2026-11-27
+- Date: 2026-11-28
 - `@duoquote/polytini` resolved to `src/bun.js`
 
 Calls per second: whole encode() or decode() calls, one line each, so higher is better. Each cell is the median of 5 rounds, and each round is the median sample of a 120 ms tinybench run in a fresh process. Rows are fastest first (geometric mean over the columns, relative to each column's fastest), and the fastest in each column is in bold. The relative tables divide by @mapbox/polyline. The typed-array tables use flat arrays instead of [lat, lng] arrays, and the batch tables decode all 1000 real-world lines in one call, so they aren't comparable with the main tables. Million points per second is at the end.
 
-Spread between the fastest and slowest round of a cell: median 10%, worst 44%.
+Spread between the fastest and slowest round of a cell: median 10%, worst 32%.
 
 | decode, calls/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.4 (flexible)** | **7.97M** | **889k** | **87.2k** | **8.49k** | **804** | **357k** |
-| @here/flexpolyline@0.1.0 | 184k | 25.4k | 2.27k | 165 | 12.3 | 10.9k |
+| **@duoquote/polytini@0.1.10 (flexible)** | **8.23M** | **897k** | **91.0k** | **8.84k** | **815** | **381k** |
+| @here/flexpolyline@0.1.0 | 198k | 26.4k | 2.50k | 189 | 13.0 | 11.7k |
 
 | encode, calls/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.4 (flexible)** | **4.86M** | **900k** | **97.3k** | **9.68k** | **873** | **383k** |
-| @here/flexpolyline@0.1.0 | 141k | 21.0k | 1.80k | 165 | 13.4 | 8.27k |
+| **@duoquote/polytini@0.1.10 (flexible)** | **5.08M** | **937k** | **102k** | **9.82k** | **956** | **424k** |
+| @here/flexpolyline@0.1.0 | 143k | 20.2k | 1.79k | 156 | 13.5 | 8.38k |
 
 | decode, million points/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.4 (flexible)** | **79.7** | **88.9** | **87.2** | **84.9** | **80.4** | **52.3** |
-| @here/flexpolyline@0.1.0 | 1.84 | 2.54 | 2.27 | 1.65 | 1.23 | 1.59 |
+| **@duoquote/polytini@0.1.10 (flexible)** | **82.3** | **89.7** | **91.0** | **88.4** | **81.5** | **55.7** |
+| @here/flexpolyline@0.1.0 | 1.98 | 2.64 | 2.50 | 1.89 | 1.30 | 1.72 |
 
 | encode, million points/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.4 (flexible)** | **48.6** | **90.0** | **97.3** | **96.8** | **87.3** | **56.0** |
-| @here/flexpolyline@0.1.0 | 1.41 | 2.10 | 1.80 | 1.65 | 1.34 | 1.21 |
+| **@duoquote/polytini@0.1.10 (flexible)** | **50.8** | **93.7** | **102** | **98.2** | **95.6** | **62.1** |
+| @here/flexpolyline@0.1.0 | 1.43 | 2.02 | 1.79 | 1.56 | 1.35 | 1.23 |
