@@ -3,146 +3,146 @@
 - Runtime: Node v23.11.1 (V8 12.9.202.28-node.14)
 - CPU: AMD Ryzen 7 5800X 8-Core Processor, 16 threads, 64 GiB RAM
 - OS: Windows_NT 10.0.26300 x64
-- Date: 2026-11-28
+- Date: 2026-11-29
 - `@duoquote/polytini` resolved to `src/node.js`
 
 Calls per second: whole encode() or decode() calls, one line each, so higher is better. Each cell is the median of 5 rounds, and each round is the median sample of a 120 ms tinybench run in a fresh process. Rows are fastest first (geometric mean over the columns, relative to each column's fastest), and the fastest in each column is in bold. The relative tables divide by @mapbox/polyline. The typed-array tables use flat arrays instead of [lat, lng] arrays, and the batch tables decode all 1000 real-world lines in one call, so they aren't comparable with the main tables. Million points per second is at the end.
 
-Spread between the fastest and slowest round of a cell: median 5%, worst 88%.
+Spread between the fastest and slowest round of a cell: median 5%, worst 112%.
 
 | decode, calls/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10** | 9.03M | **1.23M** | **135k** | **12.7k** | 244 | **496k** |
-| @placemarkio/polyline@2.0.3 | 9.61M | 1.01M | 90.2k | 9.32k | **386** | 370k |
-| @mapbox/polyline@1.2.1 | **10.1M** | 951k | 93.7k | 9.39k | 339 | 361k |
-| **@duoquote/polytini@0.1.10 (lite)** | 9.66M | 1.22M | 112k | 10.0k | 177 | 418k |
-| **@duoquote/polytini@0.1.10 (web entry)** | 8.89M | 1.17M | 111k | 10.1k | 179 | 420k |
-| **@duoquote/polytini@0.1.10 (wasm)** | 8.75M | 1.16M | 112k | 10.0k | 175 | 417k |
-| @googlemaps/polyline-codec@1.0.28 | 7.55M | 1.17M | 117k | 10.8k | 182 | 388k |
-| google-polyline@2.0.0 | 8.69M | 935k | 79.3k | 7.76k | 238 | 336k |
-| @pirxpilot/google-polyline@4.0.1 | 7.53M | 782k | 71.1k | 7.17k | 269 | 313k |
-| polyline-encoded@0.0.9 | 2.08M | 243k | 24.2k | 2.17k | 65.8 | 131k |
-| @lp-labs/polyline-codec@0.1.0 | 571k | 72.3k | 6.57k | 550 | 32.8 | 33.5k |
-| decode-google-map-polyline@1.0.1 | 141k | 23.7k | 2.48k | 225 | 14.8 | 15.5k |
+| **@duoquote/polytini@0.1.12** | 8.86M | **1.23M** | **133k** | **12.5k** | 238 | **496k** |
+| @mapbox/polyline@1.2.1 | **10.2M** | 967k | 89.6k | 9.11k | **363** | 358k |
+| **@duoquote/polytini@0.1.12 (lite)** | 9.32M | 1.22M | 110k | 9.92k | 180 | 413k |
+| **@duoquote/polytini@0.1.12 (web entry)** | 8.81M | 1.15M | 109k | 9.66k | 174 | 410k |
+| **@duoquote/polytini@0.1.12 (wasm)** | 8.67M | 1.13M | 108k | 9.53k | 174 | 416k |
+| @placemarkio/polyline@2.0.3 | 9.56M | 1.02M | 89.1k | 9.23k | 233 | 359k |
+| @googlemaps/polyline-codec@1.0.28 | 7.27M | 1.14M | 115k | 10.4k | 177 | 377k |
+| google-polyline@2.0.0 | 8.28M | 905k | 77.5k | 7.75k | 232 | 340k |
+| @pirxpilot/google-polyline@4.0.1 | 7.20M | 749k | 69.6k | 7.09k | 332 | 303k |
+| polyline-encoded@0.0.9 | 2.11M | 239k | 22.4k | 2.08k | 64.4 | 129k |
+| @lp-labs/polyline-codec@0.1.0 | 561k | 70.4k | 6.50k | 544 | 33.4 | 33.4k |
+| decode-google-map-polyline@1.0.1 | 137k | 23.0k | 2.39k | 219 | 14.5 | 15.4k |
 
 | encode, calls/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10** | **7.55M** | **1.39M** | 139k | **12.6k** | **1.13k** | **525k** |
-| **@duoquote/polytini@0.1.10 (wasm)** | 4.82M | 1.38M | **144k** | 10.2k | 1.03k | 409k |
-| **@duoquote/polytini@0.1.10 (lite)** | 5.65M | 832k | 85.5k | 8.40k | 411 | 510k |
-| **@duoquote/polytini@0.1.10 (web entry)** | 5.05M | 777k | 81.0k | 8.12k | 415 | 472k |
-| google-polyline@2.0.0 | 5.10M | 680k | 65.3k | 5.05k | 158 | 241k |
-| @pirxpilot/google-polyline@4.0.1 | 4.21M | 588k | 67.4k | 5.34k | 159 | 245k |
-| @placemarkio/polyline@2.0.3 | 3.41M | 571k | 54.1k | 4.70k | 137 | 203k |
-| @mapbox/polyline@1.2.1 | 3.04M | 499k | 46.8k | 4.02k | 131 | 180k |
-| @googlemaps/polyline-codec@1.0.28 | 1.58M | 225k | 19.6k | 1.36k | 111 | 87.7k |
-| @lp-labs/polyline-codec@0.1.0 | 761k | 97.7k | 8.68k | 739 | 49.3 | 42.4k |
-| polyline-encoded@0.0.9 | 195k | 20.1k | 1.96k | 194 | 18.4 | 12.9k |
+| **@duoquote/polytini@0.1.12 (wasm)** | 5.01M | **1.71M** | **198k** | **20.1k** | **1.83k** | **1.08M** |
+| **@duoquote/polytini@0.1.12** | **7.98M** | 1.69M | 168k | 15.6k | 1.26k | 537k |
+| **@duoquote/polytini@0.1.12 (web entry)** | 5.28M | 818k | 86.6k | 8.65k | 418 | 497k |
+| **@duoquote/polytini@0.1.12 (lite)** | 5.53M | 826k | 85.3k | 8.35k | 359 | 495k |
+| google-polyline@2.0.0 | 4.99M | 674k | 64.2k | 4.98k | 153 | 236k |
+| @pirxpilot/google-polyline@4.0.1 | 4.04M | 561k | 66.1k | 5.16k | 156 | 237k |
+| @placemarkio/polyline@2.0.3 | 3.32M | 551k | 53.2k | 4.56k | 135 | 201k |
+| @mapbox/polyline@1.2.1 | 3.00M | 491k | 46.1k | 3.94k | 128 | 180k |
+| @googlemaps/polyline-codec@1.0.28 | 1.55M | 215k | 19.1k | 1.33k | 107 | 87.8k |
+| @lp-labs/polyline-codec@0.1.0 | 750k | 95.9k | 8.51k | 745 | 48.5 | 41.6k |
+| polyline-encoded@0.0.9 | 193k | 20.0k | 1.93k | 189 | 18.1 | 12.9k |
 
 | decode, vs @mapbox/polyline = 1.00x | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10** | 0.89x | **1.30x** | **1.44x** | **1.35x** | 0.72x | **1.38x** |
-| @placemarkio/polyline@2.0.3 | 0.95x | 1.06x | 0.96x | 0.99x | **1.14x** | 1.02x |
-| @mapbox/polyline@1.2.1 | **1.00x** | 1.00x | 1.00x | 1.00x | 1.00x | 1.00x |
-| **@duoquote/polytini@0.1.10 (lite)** | 0.95x | 1.29x | 1.20x | 1.07x | 0.52x | 1.16x |
-| **@duoquote/polytini@0.1.10 (web entry)** | 0.88x | 1.23x | 1.19x | 1.07x | 0.53x | 1.16x |
-| **@duoquote/polytini@0.1.10 (wasm)** | 0.86x | 1.22x | 1.20x | 1.07x | 0.52x | 1.16x |
-| @googlemaps/polyline-codec@1.0.28 | 0.74x | 1.23x | 1.24x | 1.15x | 0.54x | 1.08x |
-| google-polyline@2.0.0 | 0.86x | 0.98x | 0.85x | 0.83x | 0.70x | 0.93x |
-| @pirxpilot/google-polyline@4.0.1 | 0.74x | 0.82x | 0.76x | 0.76x | 0.79x | 0.87x |
-| polyline-encoded@0.0.9 | 0.20x | 0.26x | 0.26x | 0.23x | 0.19x | 0.36x |
-| @lp-labs/polyline-codec@0.1.0 | 0.06x | 0.08x | 0.07x | 0.06x | 0.10x | 0.09x |
+| **@duoquote/polytini@0.1.12** | 0.87x | **1.27x** | **1.48x** | **1.37x** | 0.66x | **1.38x** |
+| @mapbox/polyline@1.2.1 | **1.00x** | 1.00x | 1.00x | 1.00x | **1.00x** | 1.00x |
+| **@duoquote/polytini@0.1.12 (lite)** | 0.92x | 1.26x | 1.23x | 1.09x | 0.50x | 1.15x |
+| **@duoquote/polytini@0.1.12 (web entry)** | 0.87x | 1.19x | 1.21x | 1.06x | 0.48x | 1.15x |
+| **@duoquote/polytini@0.1.12 (wasm)** | 0.85x | 1.16x | 1.21x | 1.05x | 0.48x | 1.16x |
+| @placemarkio/polyline@2.0.3 | 0.94x | 1.06x | 0.99x | 1.01x | 0.64x | 1.00x |
+| @googlemaps/polyline-codec@1.0.28 | 0.72x | 1.18x | 1.28x | 1.14x | 0.49x | 1.05x |
+| google-polyline@2.0.0 | 0.81x | 0.94x | 0.86x | 0.85x | 0.64x | 0.95x |
+| @pirxpilot/google-polyline@4.0.1 | 0.71x | 0.77x | 0.78x | 0.78x | 0.91x | 0.85x |
+| polyline-encoded@0.0.9 | 0.21x | 0.25x | 0.25x | 0.23x | 0.18x | 0.36x |
+| @lp-labs/polyline-codec@0.1.0 | 0.06x | 0.07x | 0.07x | 0.06x | 0.09x | 0.09x |
 | decode-google-map-polyline@1.0.1 | 0.01x | 0.02x | 0.03x | 0.02x | 0.04x | 0.04x |
 
 | encode, vs @mapbox/polyline = 1.00x | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10** | **2.48x** | **2.79x** | 2.98x | **3.14x** | **8.63x** | **2.92x** |
-| **@duoquote/polytini@0.1.10 (wasm)** | 1.58x | 2.76x | **3.09x** | 2.55x | 7.85x | 2.27x |
-| **@duoquote/polytini@0.1.10 (lite)** | 1.86x | 1.67x | 1.83x | 2.09x | 3.14x | 2.83x |
-| **@duoquote/polytini@0.1.10 (web entry)** | 1.66x | 1.56x | 1.73x | 2.02x | 3.17x | 2.62x |
-| google-polyline@2.0.0 | 1.68x | 1.36x | 1.40x | 1.25x | 1.20x | 1.34x |
-| @pirxpilot/google-polyline@4.0.1 | 1.38x | 1.18x | 1.44x | 1.33x | 1.21x | 1.36x |
-| @placemarkio/polyline@2.0.3 | 1.12x | 1.14x | 1.16x | 1.17x | 1.05x | 1.13x |
+| **@duoquote/polytini@0.1.12 (wasm)** | 1.67x | **3.49x** | **4.30x** | **5.09x** | **14x** | **6.00x** |
+| **@duoquote/polytini@0.1.12** | **2.66x** | 3.44x | 3.65x | 3.96x | 9.87x | 2.99x |
+| **@duoquote/polytini@0.1.12 (web entry)** | 1.76x | 1.67x | 1.88x | 2.19x | 3.28x | 2.76x |
+| **@duoquote/polytini@0.1.12 (lite)** | 1.84x | 1.68x | 1.85x | 2.12x | 2.81x | 2.75x |
+| google-polyline@2.0.0 | 1.67x | 1.37x | 1.39x | 1.26x | 1.20x | 1.31x |
+| @pirxpilot/google-polyline@4.0.1 | 1.35x | 1.14x | 1.44x | 1.31x | 1.22x | 1.32x |
+| @placemarkio/polyline@2.0.3 | 1.11x | 1.12x | 1.16x | 1.16x | 1.06x | 1.12x |
 | @mapbox/polyline@1.2.1 | 1.00x | 1.00x | 1.00x | 1.00x | 1.00x | 1.00x |
-| @googlemaps/polyline-codec@1.0.28 | 0.52x | 0.45x | 0.42x | 0.34x | 0.85x | 0.49x |
-| @lp-labs/polyline-codec@0.1.0 | 0.25x | 0.20x | 0.19x | 0.18x | 0.38x | 0.24x |
+| @googlemaps/polyline-codec@1.0.28 | 0.52x | 0.44x | 0.42x | 0.34x | 0.84x | 0.49x |
+| @lp-labs/polyline-codec@0.1.0 | 0.25x | 0.20x | 0.18x | 0.19x | 0.38x | 0.23x |
 | polyline-encoded@0.0.9 | 0.06x | 0.04x | 0.04x | 0.05x | 0.14x | 0.07x |
 
 | decode, typed arrays, calls/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10 (Float64Array)** | 2.04M | **841k** | **90.1k** | **10.9k** | **1.24k** | 368k |
-| **@duoquote/polytini@0.1.10 (wasm, Float64Array)** | 2.03M | 756k | 84.1k | 10.2k | 1.23k | **379k** |
-| ol@10.11.0 (encodeDeltas/decodeDeltas) | **6.06M** | 659k | 62.0k | 5.04k | 452 | 256k |
+| **@duoquote/polytini@0.1.12 (wasm, Float64Array)** | 2.11M | **1000k** | **110k** | **13.3k** | **1.71k** | **424k** |
+| **@duoquote/polytini@0.1.12 (Float64Array)** | 2.12M | 802k | 88.7k | 10.5k | 1.24k | 354k |
+| ol@10.11.0 (encodeDeltas/decodeDeltas) | **5.79M** | 636k | 63.1k | 5.02k | 445 | 261k |
 
 | encode, typed arrays, calls/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10 (Float64Array)** | **7.69M** | 1.43M | 150k | **13.7k** | **1.16k** | **562k** |
-| **@duoquote/polytini@0.1.10 (wasm, Float64Array)** | 5.06M | **1.65M** | **176k** | 12.0k | 1.13k | 479k |
-| ol@10.11.0 (encodeDeltas/decodeDeltas) | 3.10M | 583k | 51.2k | 3.92k | 130 | 180k |
+| **@duoquote/polytini@0.1.12 (wasm, Float64Array)** | 5.21M | **2.17M** | **258k** | **26.7k** | **2.09k** | **1.39M** |
+| **@duoquote/polytini@0.1.12 (Float64Array)** | **8.46M** | 1.84M | 184k | 17.1k | 1.33k | 611k |
+| ol@10.11.0 (encodeDeltas/decodeDeltas) | 3.01M | 573k | 50.3k | 3.85k | 128 | 176k |
 
 | decode, real-world lines/s | 1000 lines, each or in one call |
 |---|--:|
-| **@duoquote/polytini@0.1.10 (wasm decodeMany/encodeMany)** | **607k** |
-| **@duoquote/polytini@0.1.10** | 496k |
-| **@duoquote/polytini@0.1.10 (web entry)** | 420k |
-| **@duoquote/polytini@0.1.10 (lite)** | 418k |
-| **@duoquote/polytini@0.1.10 (wasm)** | 417k |
-| @googlemaps/polyline-codec@1.0.28 | 388k |
-| **@duoquote/polytini@0.1.10 (wasm, Float64Array)** | 379k |
-| @placemarkio/polyline@2.0.3 | 370k |
-| **@duoquote/polytini@0.1.10 (Float64Array)** | 368k |
-| @mapbox/polyline@1.2.1 | 361k |
-| google-polyline@2.0.0 | 336k |
-| @pirxpilot/google-polyline@4.0.1 | 313k |
-| **@duoquote/polytini@0.1.10 (deck.gl binaryPaths)** | 296k |
-| ol@10.11.0 (encodeDeltas/decodeDeltas) | 256k |
-| polyline-encoded@0.0.9 | 131k |
-| @lp-labs/polyline-codec@0.1.0 | 33.5k |
-| decode-google-map-polyline@1.0.1 | 15.5k |
+| **@duoquote/polytini@0.1.12 (wasm decodeMany/encodeMany)** | **760k** |
+| **@duoquote/polytini@0.1.12** | 496k |
+| **@duoquote/polytini@0.1.12 (wasm, Float64Array)** | 424k |
+| **@duoquote/polytini@0.1.12 (wasm)** | 416k |
+| **@duoquote/polytini@0.1.12 (lite)** | 413k |
+| **@duoquote/polytini@0.1.12 (web entry)** | 410k |
+| @googlemaps/polyline-codec@1.0.28 | 377k |
+| @placemarkio/polyline@2.0.3 | 359k |
+| @mapbox/polyline@1.2.1 | 358k |
+| **@duoquote/polytini@0.1.12 (Float64Array)** | 354k |
+| google-polyline@2.0.0 | 340k |
+| @pirxpilot/google-polyline@4.0.1 | 303k |
+| **@duoquote/polytini@0.1.12 (deck.gl binaryPaths)** | 298k |
+| ol@10.11.0 (encodeDeltas/decodeDeltas) | 261k |
+| polyline-encoded@0.0.9 | 129k |
+| @lp-labs/polyline-codec@0.1.0 | 33.4k |
+| decode-google-map-polyline@1.0.1 | 15.4k |
 
 | encode, real-world lines/s | 1000 lines, each or in one call |
 |---|--:|
-| **@duoquote/polytini@0.1.10 (Float64Array)** | **562k** |
-| **@duoquote/polytini@0.1.10** | 525k |
-| **@duoquote/polytini@0.1.10 (lite)** | 510k |
-| **@duoquote/polytini@0.1.10 (wasm, Float64Array)** | 479k |
-| **@duoquote/polytini@0.1.10 (web entry)** | 472k |
-| **@duoquote/polytini@0.1.10 (wasm)** | 409k |
-| **@duoquote/polytini@0.1.10 (wasm decodeMany/encodeMany)** | 390k |
-| @pirxpilot/google-polyline@4.0.1 | 245k |
-| google-polyline@2.0.0 | 241k |
-| @placemarkio/polyline@2.0.3 | 203k |
+| **@duoquote/polytini@0.1.12 (wasm, Float64Array)** | **1.39M** |
+| **@duoquote/polytini@0.1.12 (wasm)** | 1.08M |
+| **@duoquote/polytini@0.1.12 (wasm decodeMany/encodeMany)** | 975k |
+| **@duoquote/polytini@0.1.12 (Float64Array)** | 611k |
+| **@duoquote/polytini@0.1.12** | 537k |
+| **@duoquote/polytini@0.1.12 (web entry)** | 497k |
+| **@duoquote/polytini@0.1.12 (lite)** | 495k |
+| @pirxpilot/google-polyline@4.0.1 | 237k |
+| google-polyline@2.0.0 | 236k |
+| @placemarkio/polyline@2.0.3 | 201k |
 | @mapbox/polyline@1.2.1 | 180k |
-| ol@10.11.0 (encodeDeltas/decodeDeltas) | 180k |
-| @googlemaps/polyline-codec@1.0.28 | 87.7k |
-| @lp-labs/polyline-codec@0.1.0 | 42.4k |
+| ol@10.11.0 (encodeDeltas/decodeDeltas) | 176k |
+| @googlemaps/polyline-codec@1.0.28 | 87.8k |
+| @lp-labs/polyline-codec@0.1.0 | 41.6k |
 | polyline-encoded@0.0.9 | 12.9k |
 
 | decode, million points/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10** | 90.3 | **123** | **135** | **127** | 24.4 | **72.6** |
-| @placemarkio/polyline@2.0.3 | 96.1 | 101 | 90.2 | 93.2 | **38.6** | 54.1 |
-| @mapbox/polyline@1.2.1 | **101** | 95.1 | 93.7 | 93.9 | 33.9 | 52.8 |
-| **@duoquote/polytini@0.1.10 (lite)** | 96.6 | 122 | 112 | 100 | 17.7 | 61.2 |
-| **@duoquote/polytini@0.1.10 (web entry)** | 88.9 | 117 | 111 | 101 | 17.9 | 61.4 |
-| **@duoquote/polytini@0.1.10 (wasm)** | 87.5 | 116 | 112 | 100 | 17.5 | 61.1 |
-| @googlemaps/polyline-codec@1.0.28 | 75.5 | 117 | 117 | 108 | 18.2 | 56.8 |
-| google-polyline@2.0.0 | 86.9 | 93.5 | 79.3 | 77.6 | 23.8 | 49.1 |
-| @pirxpilot/google-polyline@4.0.1 | 75.3 | 78.2 | 71.1 | 71.7 | 26.9 | 45.8 |
-| polyline-encoded@0.0.9 | 20.8 | 24.3 | 24.2 | 21.7 | 6.58 | 19.2 |
-| @lp-labs/polyline-codec@0.1.0 | 5.71 | 7.23 | 6.57 | 5.50 | 3.28 | 4.90 |
-| decode-google-map-polyline@1.0.1 | 1.41 | 2.37 | 2.48 | 2.25 | 1.48 | 2.26 |
+| **@duoquote/polytini@0.1.12** | 88.6 | **123** | **133** | **125** | 23.8 | **72.5** |
+| @mapbox/polyline@1.2.1 | **102** | 96.7 | 89.6 | 91.1 | **36.3** | 52.4 |
+| **@duoquote/polytini@0.1.12 (lite)** | 93.2 | 122 | 110 | 99.2 | 18.0 | 60.4 |
+| **@duoquote/polytini@0.1.12 (web entry)** | 88.1 | 115 | 109 | 96.6 | 17.4 | 60.0 |
+| **@duoquote/polytini@0.1.12 (wasm)** | 86.7 | 113 | 108 | 95.3 | 17.4 | 60.8 |
+| @placemarkio/polyline@2.0.3 | 95.6 | 102 | 89.1 | 92.3 | 23.3 | 52.5 |
+| @googlemaps/polyline-codec@1.0.28 | 72.7 | 114 | 115 | 104 | 17.7 | 55.2 |
+| google-polyline@2.0.0 | 82.8 | 90.5 | 77.5 | 77.5 | 23.2 | 49.8 |
+| @pirxpilot/google-polyline@4.0.1 | 72.0 | 74.9 | 69.6 | 70.9 | 33.2 | 44.4 |
+| polyline-encoded@0.0.9 | 21.1 | 23.9 | 22.4 | 20.8 | 6.44 | 18.9 |
+| @lp-labs/polyline-codec@0.1.0 | 5.61 | 7.04 | 6.50 | 5.44 | 3.34 | 4.89 |
+| decode-google-map-polyline@1.0.1 | 1.37 | 2.30 | 2.39 | 2.19 | 1.45 | 2.26 |
 
 | encode, million points/s | 10 pts | 100 pts | 1,000 pts | 10,000 pts | 100,000 pts | real-world line |
 |---|--:|--:|--:|--:|--:|--:|
-| **@duoquote/polytini@0.1.10** | **75.5** | **139** | 139 | **126** | **113** | **76.9** |
-| **@duoquote/polytini@0.1.10 (wasm)** | 48.2 | 138 | **144** | 102 | 103 | 59.9 |
-| **@duoquote/polytini@0.1.10 (lite)** | 56.5 | 83.2 | 85.5 | 84.0 | 41.1 | 74.6 |
-| **@duoquote/polytini@0.1.10 (web entry)** | 50.5 | 77.7 | 81.0 | 81.2 | 41.5 | 69.0 |
-| google-polyline@2.0.0 | 51.0 | 68.0 | 65.3 | 50.5 | 15.8 | 35.3 |
-| @pirxpilot/google-polyline@4.0.1 | 42.1 | 58.8 | 67.4 | 53.4 | 15.9 | 35.8 |
-| @placemarkio/polyline@2.0.3 | 34.1 | 57.1 | 54.1 | 47.0 | 13.7 | 29.7 |
-| @mapbox/polyline@1.2.1 | 30.4 | 49.9 | 46.8 | 40.2 | 13.1 | 26.4 |
-| @googlemaps/polyline-codec@1.0.28 | 15.8 | 22.5 | 19.6 | 13.6 | 11.1 | 12.8 |
-| @lp-labs/polyline-codec@0.1.0 | 7.61 | 9.77 | 8.68 | 7.39 | 4.93 | 6.21 |
-| polyline-encoded@0.0.9 | 1.95 | 2.01 | 1.96 | 1.94 | 1.84 | 1.88 |
+| **@duoquote/polytini@0.1.12 (wasm)** | 50.1 | **171** | **198** | **201** | **183** | **158** |
+| **@duoquote/polytini@0.1.12** | **79.8** | 169 | 168 | 156 | 126 | 78.6 |
+| **@duoquote/polytini@0.1.12 (web entry)** | 52.8 | 81.8 | 86.6 | 86.5 | 41.8 | 72.8 |
+| **@duoquote/polytini@0.1.12 (lite)** | 55.3 | 82.6 | 85.3 | 83.5 | 35.9 | 72.4 |
+| google-polyline@2.0.0 | 49.9 | 67.4 | 64.2 | 49.8 | 15.3 | 34.5 |
+| @pirxpilot/google-polyline@4.0.1 | 40.4 | 56.1 | 66.1 | 51.6 | 15.6 | 34.7 |
+| @placemarkio/polyline@2.0.3 | 33.2 | 55.1 | 53.2 | 45.6 | 13.5 | 29.4 |
+| @mapbox/polyline@1.2.1 | 30.0 | 49.1 | 46.1 | 39.4 | 12.8 | 26.3 |
+| @googlemaps/polyline-codec@1.0.28 | 15.5 | 21.5 | 19.1 | 13.3 | 10.7 | 12.8 |
+| @lp-labs/polyline-codec@0.1.0 | 7.50 | 9.59 | 8.51 | 7.45 | 4.85 | 6.08 |
+| polyline-encoded@0.0.9 | 1.93 | 2.00 | 1.93 | 1.89 | 1.81 | 1.89 |

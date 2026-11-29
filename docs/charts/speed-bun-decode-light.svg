@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="370" viewBox="0 0 680 370" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="t">Bun: decode speed relative to @mapbox/polyline</title>
-<desc id="d">Calls per second on the real-world lines (median 82 points), @mapbox/polyline = 1.0x. Higher is faster. 2026-11-28.. @duoquote/polytini 1.60x, @duoquote/polytini (web entry) 1.48x, @duoquote/polytini (lite) 1.47x, @duoquote/polytini (wasm) 1.44x, @googlemaps/polyline-codec 1.20x, @placemarkio/polyline 1.09x, google-polyline 1.04x, @mapbox/polyline (baseline) 1.00x, @pirxpilot/google-polyline 0.50x, polyline-encoded 0.41x, decode-google-map-polyline 0.07x, @lp-labs/polyline-codec 0.07x.</desc>
+<desc id="d">Calls per second on the real-world lines (median 82 points), @mapbox/polyline = 1.0x. Higher is faster. 2026-11-29.. @duoquote/polytini 1.58x, @duoquote/polytini (lite) 1.50x, @duoquote/polytini (web entry) 1.49x, @duoquote/polytini (wasm) 1.41x, @googlemaps/polyline-codec 1.20x, @placemarkio/polyline 1.12x, google-polyline 1.05x, @mapbox/polyline (baseline) 1.00x, @pirxpilot/google-polyline 0.52x, polyline-encoded 0.41x, decode-google-map-polyline 0.08x, @lp-labs/polyline-codec 0.07x.</desc>
 <rect width="680" height="370" rx="6" fill="#ffffff"/>
 <text x="16" y="24" font-size="15" font-weight="600" fill="#191919">Bun: decode speed relative to @mapbox/polyline</text>
-<text x="16" y="43" font-size="12" fill="#666666">Calls per second on the real-world lines (median 82 points), @mapbox/polyline = 1.0x. Higher is faster. 2026-11-28.</text>
+<text x="16" y="43" font-size="12" fill="#666666">Calls per second on the real-world lines (median 82 points), @mapbox/polyline = 1.0x. Higher is faster. 2026-11-29.</text>
 <text x="215.60000000000002" y="73" font-size="12" text-anchor="end" fill="#191919" font-weight="600">@duoquote/polytini</text>
-<path d="M225.60000000000002,62h338.8571428571429a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-338.8571428571429z" fill="#257de0"><title>@duoquote/polytini: 1.60x</title></path>
-<text x="574.4571428571429" y="73" font-size="12" fill="#191919">1.60x</text>
-<text x="215.60000000000002" y="97" font-size="12" text-anchor="end" fill="#191919" font-weight="600">@duoquote/polytini (web entry)</text>
-<path d="M225.60000000000002,86h311.5306116540588a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-311.5306116540588z" fill="#257de0"><title>@duoquote/polytini (web entry): 1.48x</title></path>
-<text x="547.1306116540588" y="97" font-size="12" fill="#191919">1.48x</text>
-<text x="215.60000000000002" y="121" font-size="12" text-anchor="end" fill="#191919" font-weight="600">@duoquote/polytini (lite)</text>
-<path d="M225.60000000000002,110h310.0938602594647a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-310.0938602594647z" fill="#257de0"><title>@duoquote/polytini (lite): 1.47x</title></path>
-<text x="545.6938602594647" y="121" font-size="12" fill="#191919">1.47x</text>
+<path d="M225.60000000000002,62h338.8571428571428a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-338.8571428571428z" fill="#257de0"><title>@duoquote/polytini: 1.58x</title></path>
+<text x="574.4571428571428" y="73" font-size="12" fill="#191919">1.58x</text>
+<text x="215.60000000000002" y="97" font-size="12" text-anchor="end" fill="#191919" font-weight="600">@duoquote/polytini (lite)</text>
+<path d="M225.60000000000002,86h320.8084102967358a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-320.8084102967358z" fill="#257de0"><title>@duoquote/polytini (lite): 1.50x</title></path>
+<text x="556.4084102967358" y="97" font-size="12" fill="#191919">1.50x</text>
+<text x="215.60000000000002" y="121" font-size="12" text-anchor="end" fill="#191919" font-weight="600">@duoquote/polytini (web entry)</text>
+<path d="M225.60000000000002,110h318.2687522593734a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-318.2687522593734z" fill="#257de0"><title>@duoquote/polytini (web entry): 1.49x</title></path>
+<text x="553.8687522593734" y="121" font-size="12" fill="#191919">1.49x</text>
 <text x="215.60000000000002" y="145" font-size="12" text-anchor="end" fill="#191919" font-weight="600">@duoquote/polytini (wasm)</text>
-<path d="M225.60000000000002,134h304.1700745672006a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-304.1700745672006z" fill="#257de0"><title>@duoquote/polytini (wasm): 1.44x</title></path>
-<text x="539.7700745672006" y="145" font-size="12" fill="#191919">1.44x</text>
+<path d="M225.60000000000002,134h302.13964686997963a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-302.13964686997963z" fill="#257de0"><title>@duoquote/polytini (wasm): 1.41x</title></path>
+<text x="537.7396468699797" y="145" font-size="12" fill="#191919">1.41x</text>
 <text x="215.60000000000002" y="169" font-size="12" text-anchor="end" fill="#191919">@googlemaps/polyline-codec</text>
-<path d="M225.60000000000002,158h251.58704697582527a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-251.58704697582527z" fill="#c2c2c2"><title>@googlemaps/polyline-codec: 1.20x</title></path>
-<text x="487.1870469758253" y="169" font-size="12" fill="#191919">1.20x</text>
+<path d="M225.60000000000002,158h256.04345987827816a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-256.04345987827816z" fill="#c2c2c2"><title>@googlemaps/polyline-codec: 1.20x</title></path>
+<text x="491.6434598782782" y="169" font-size="12" fill="#191919">1.20x</text>
 <text x="215.60000000000002" y="193" font-size="12" text-anchor="end" fill="#191919">@placemarkio/polyline</text>
-<path d="M225.60000000000002,182h229.63794497391734a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-229.63794497391734z" fill="#c2c2c2"><title>@placemarkio/polyline: 1.09x</title></path>
-<text x="465.23794497391737" y="193" font-size="12" fill="#191919">1.09x</text>
+<path d="M225.60000000000002,182h238.28366221441826a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-238.28366221441826z" fill="#c2c2c2"><title>@placemarkio/polyline: 1.12x</title></path>
+<text x="473.8836622144183" y="193" font-size="12" fill="#191919">1.12x</text>
 <text x="215.60000000000002" y="217" font-size="12" text-anchor="end" fill="#191919">google-polyline</text>
-<path d="M225.60000000000002,206h217.87994416007223a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-217.87994416007223z" fill="#c2c2c2"><title>google-polyline: 1.04x</title></path>
-<text x="453.47994416007225" y="217" font-size="12" fill="#191919">1.04x</text>
+<path d="M225.60000000000002,206h224.22854611511428a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-224.22854611511428z" fill="#c2c2c2"><title>google-polyline: 1.05x</title></path>
+<text x="459.8285461151143" y="217" font-size="12" fill="#191919">1.05x</text>
 <text x="215.60000000000002" y="241" font-size="12" text-anchor="end" fill="#191919">@mapbox/polyline (baseline)</text>
-<path d="M225.60000000000002,230h209.6757020182693a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-209.6757020182693z" fill="#c2c2c2"><title>@mapbox/polyline (baseline): 1.00x</title></path>
-<text x="445.2757020182693" y="241" font-size="12" fill="#191919">1.00x</text>
+<path d="M225.60000000000002,230h212.68796906235985a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-212.68796906235985z" fill="#c2c2c2"><title>@mapbox/polyline (baseline): 1.00x</title></path>
+<text x="448.2879690623599" y="241" font-size="12" fill="#191919">1.00x</text>
 <text x="215.60000000000002" y="265" font-size="12" text-anchor="end" fill="#191919">@pirxpilot/google-polyline</text>
-<path d="M225.60000000000002,254h101.89734407142464a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-101.89734407142464z" fill="#c2c2c2"><title>@pirxpilot/google-polyline: 0.50x</title></path>
-<text x="337.49734407142466" y="265" font-size="12" fill="#191919">0.50x</text>
+<path d="M225.60000000000002,254h108.88682235837223a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-108.88682235837223z" fill="#c2c2c2"><title>@pirxpilot/google-polyline: 0.52x</title></path>
+<text x="344.48682235837225" y="265" font-size="12" fill="#191919">0.52x</text>
 <text x="215.60000000000002" y="289" font-size="12" text-anchor="end" fill="#191919">polyline-encoded</text>
-<path d="M225.60000000000002,278h83.13348036187205a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-83.13348036187205z" fill="#c2c2c2"><title>polyline-encoded: 0.41x</title></path>
-<text x="318.73348036187207" y="289" font-size="12" fill="#191919">0.41x</text>
+<path d="M225.60000000000002,278h83.81952090956787a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-83.81952090956787z" fill="#c2c2c2"><title>polyline-encoded: 0.41x</title></path>
+<text x="319.4195209095679" y="289" font-size="12" fill="#191919">0.41x</text>
 <text x="215.60000000000002" y="313" font-size="12" text-anchor="end" fill="#191919">decode-google-map-polyline</text>
-<path d="M225.60000000000002,302h11.992309390246078a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-11.992309390246078z" fill="#c2c2c2"><title>decode-google-map-polyline: 0.07x</title></path>
-<text x="247.5923093902461" y="313" font-size="12" fill="#191919">0.07x</text>
+<path d="M225.60000000000002,302h12.344281831206871a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-12.344281831206871z" fill="#c2c2c2"><title>decode-google-map-polyline: 0.08x</title></path>
+<text x="247.9442818312069" y="313" font-size="12" fill="#191919">0.08x</text>
 <text x="215.60000000000002" y="337" font-size="12" text-anchor="end" fill="#191919">@lp-labs/polyline-codec</text>
-<path d="M225.60000000000002,326h10.219083764164765a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-10.219083764164765z" fill="#c2c2c2"><title>@lp-labs/polyline-codec: 0.07x</title></path>
-<text x="245.8190837641648" y="337" font-size="12" fill="#191919">0.07x</text>
-<line x1="439.3" y1="54" x2="439.3" y2="346" stroke="#666666" stroke-width="1"/>
-<text x="439.3" y="360" font-size="11" text-anchor="middle" fill="#666666">1.0x</text>
+<path d="M225.60000000000002,326h10.400421658494679a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-10.400421658494679z" fill="#c2c2c2"><title>@lp-labs/polyline-codec: 0.07x</title></path>
+<text x="246.0004216584947" y="337" font-size="12" fill="#191919">0.07x</text>
+<line x1="442.3" y1="54" x2="442.3" y2="346" stroke="#666666" stroke-width="1"/>
+<text x="442.3" y="360" font-size="11" text-anchor="middle" fill="#666666">1.0x</text>
 
 </svg>
